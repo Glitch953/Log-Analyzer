@@ -1,0 +1,95 @@
+name: Build and Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: windows
+            os: windows-latest
+            binary: log-analyzer.exe
+          - name: linux
+            os: ubuntu-22.04
+            binary: log-analyzer
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install PyInstaller
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Run tests
+        run: python -m unittest discover -v
+
+      - name: Build executable
+        run: pyinstaller --onefile --name log-analyzer main.py
+
+      - name: Smoke test
+        shell: bash
+        run: ./dist/${{ matrix.binary }} stats sample.log --color never
+
+      - name: Package (Windows demo zip)
+        if: matrix.name == 'windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path package | Out-Null
+          Copy-Item dist/log-analyzer.exe package/
+          Copy-Item sample.log package/
+          Compress-Archive -Path package/* -DestinationPath log-analyzer-windows-demo.zip
+
+      - name: Package (Linux / Kali tar.gz)
+        if: matrix.name == 'linux'
+        run: |
+          mkdir package
+          cp dist/log-analyzer package/
+          cp sample.log package/
+          chmod +x package/log-analyzer
+          tar -czf log-analyzer-linux-kali.tar.gz -C package .
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-analyzer-${{ matrix.name }}
+          path: |
+            log-analyzer-windows-demo.zip
+            log-analyzer-linux-kali.tar.gz
+          if-no-files-found: ignore
+
+  release:
+    name: Create GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/log-analyzer-windows-demo.zip
+            artifacts/log-analyzer-linux-kali.tar.gz
+          generate_release_notes: true

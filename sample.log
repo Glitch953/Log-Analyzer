@@ -1,0 +1,237 @@
+# shop-api log, rotated 2026-12-19 00:00
+2026-12-19 08:01:35 INFO     app.http: GET /api/products 200 in 95 ms
+2026-12-19 08:05:13 INFO     app.http: POST /api/orders 201 in 75 ms
+2026-12-19 08:05:37 INFO     app.cache: Cache refreshed (758 keys)
+2026-12-19 08:37:17 INFO     app.http: POST /api/orders 201 in 289 ms
+2026-12-19 08:44:34 INFO     app.http: GET /api/products 200 in 101 ms
+2026-12-19 08:47:06 INFO     app.http: GET /api/products 200 in 35 ms
+2026-12-19 08:47:17 INFO     app.cache: Cache refreshed (225 keys)
+2026-12-19 08:48:51 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 1106
+2026-12-19 09:05:35 ERROR    app.payment: Payment declined for order 56201
+2026-12-19 09:06:22 INFO     app.http: GET /api/products 200 in 66 ms
+2026-12-19 09:10:23 INFO     app.cache: Cache refreshed (573 keys)
+2026-12-19 09:16:51 WARNING  app.http: Slow request GET /api/search took 2136 ms
+2026-12-19 09:17:29 WARNING  app.http: Slow request GET /api/search took 1678 ms
+2026-12-19 09:21:17 INFO     app.http: GET /api/products 200 in 72 ms
+2026-12-19 09:34:07 INFO     app.http: GET /api/products 200 in 76 ms
+2026-12-19 09:36:12 INFO     app.http: POST /api/orders 201 in 245 ms
+2026-12-19 09:38:40 INFO     app.cache: Cache refreshed (273 keys)
+2026-12-19 09:42:14 DEBUG    app.cache: Cache hit for key product:146
+2026-12-19 09:44:59 INFO     app.http: POST /api/orders 201 in 196 ms
+2026-12-19 09:48:21 INFO     app.http: GET /api/products 200 in 140 ms
+2026-12-19 09:54:14 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 2307
+2026-12-19 10:08:32 INFO     app.worker: Job email-digest finished in 6.3s
+2026-12-19 10:09:16 INFO     app.http: POST /api/orders 201 in 294 ms
+2026-12-19 10:14:52 WARNING  app.http: Slow request GET /api/search took 1014 ms
+2026-12-19 10:15:10 INFO     app.http: GET /api/products 200 in 111 ms
+2026-12-19 10:16:35 INFO     app.worker: Job email-digest finished in 8.8s
+2026-12-19 10:24:24 INFO     app.http: POST /api/orders 201 in 92 ms
+2026-12-19 10:25:17 INFO     app.http: GET /api/products 200 in 58 ms
+2026-12-19 10:27:57 INFO     app.http: GET /api/products 200 in 92 ms
+2026-12-19 10:34:48 INFO     app.http: GET /api/products 200 in 131 ms
+2026-12-19 10:35:34 INFO     app.http: GET /api/products 200 in 113 ms
+2026-12-19 10:36:56 INFO     app.http: GET /api/products 200 in 134 ms
+2026-12-19 10:41:31 DEBUG    app.cache: Cache hit for key product:317
+2026-12-19 10:43:20 INFO     app.cache: Cache refreshed (424 keys)
+2026-12-19 10:43:46 WARNING  app.http: Slow request GET /api/search took 923 ms
+2026-12-19 10:50:43 INFO     app.http: GET /api/products 200 in 38 ms
+2026-12-19 10:55:07 INFO     app.auth: User 1771 logged in
+2026-12-19 10:59:40 INFO     app.auth: User 5422 logged in
+2026-12-19 11:00:04 INFO     app.http: GET /api/products 200 in 46 ms
+2026-12-19 11:03:15 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 4923
+2026-12-19 11:05:46 WARNING  app.http: Slow request GET /api/search took 1061 ms
+2026-12-19 11:06:55 INFO     app.http: GET /api/products 200 in 134 ms
+2026-12-19 11:10:16 WARNING  app.cache: Cache miss rate above 40%
+2026-12-19 11:12:09 INFO     app.worker: Job email-digest finished in 9.9s
+2026-12-19 11:13:59 INFO     app.auth: User 7932 logged in
+2026-12-19 11:15:14 INFO     app.auth: User 2982 logged in
+2026-12-19 11:21:07 INFO     app.http: GET /api/products 200 in 100 ms
+2026-12-19 11:28:57 INFO     app.http: POST /api/orders 201 in 251 ms
+2026-12-19 11:29:00 INFO     app.http: POST /api/orders 201 in 140 ms
+2026-12-19 11:31:01 WARNING  app.auth: Failed login attempt for user 1009 from 10.0.9.84
+2026-12-19 11:32:48 ERROR    app.payment: Payment declined for order 54315
+2026-12-19 11:34:49 INFO     app.http: POST /api/orders 201 in 142 ms
+2026-12-19 11:37:35 INFO     app.http: GET /api/products 200 in 20 ms
+2026-12-19 11:42:30 DEBUG    app.cache: Cache hit for key product:231
+2026-12-19 11:45:19 INFO     app.auth: User 4295 logged in
+2026-12-19 11:48:34 INFO     app.auth: User 2133 logged in
+2026-12-19 11:56:53 INFO     app.http: GET /api/products 200 in 64 ms
+2026-12-19 12:03:03 INFO     app.auth: User 6138 logged in
+2026-12-19 12:03:41 WARNING  app.auth: Failed login attempt for user 8260 from 10.0.8.27
+2026-12-19 12:08:27 INFO     app.http: GET /api/products 200 in 75 ms
+2026-12-19 12:09:12 INFO     app.http: POST /api/orders 201 in 309 ms
+2026-12-19 12:10:03 INFO     app.worker: Job email-digest finished in 9.8s
+2026-12-19 12:10:26 ERROR    app.payment: Payment declined for order 53872
+2026-12-19 12:14:04 DEBUG    app.cache: Cache hit for key product:160
+2026-12-19 12:15:12 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 2790
+2026-12-19 12:15:17 WARNING  app.auth: Failed login attempt for user 6413 from 10.0.1.133
+2026-12-19 12:15:55 INFO     app.http: GET /api/products 200 in 77 ms
+2026-12-19 12:24:16 WARNING  app.auth: Failed login attempt for user 3697 from 10.0.6.2
+2026-12-19 12:29:55 INFO     app.http: POST /api/orders 201 in 270 ms
+2026-12-19 12:34:08 INFO     app.cache: Cache refreshed (419 keys)
+2026-12-19 12:36:30 DEBUG    app.cache: Cache hit for key product:684
+2026-12-19 12:37:47 INFO     app.http: POST /api/orders 201 in 89 ms
+2026-12-19 12:41:41 DEBUG    app.cache: Cache hit for key product:789
+2026-12-19 12:42:27 INFO     app.http: GET /api/products 200 in 30 ms
+2026-12-19 12:46:21 INFO     app.http: GET /api/products 200 in 69 ms
+2026-12-19 12:50:29 WARNING  app.cache: Cache miss rate above 40%
+2026-12-19 12:51:26 INFO     app.http: GET /api/products 200 in 78 ms
+2026-12-19 12:53:00 ERROR    app.http: Upstream service returned 502
+2026-12-19 12:55:25 INFO     app.auth: User 4502 logged in
+2026-12-19 13:00:29 INFO     app.http: POST /api/orders 201 in 97 ms
+2026-12-19 13:02:39 INFO     app.http: GET /api/products 200 in 94 ms
+2026-12-19 13:08:16 INFO     app.http: GET /api/products 200 in 130 ms
+2026-12-19 13:10:28 WARNING  app.auth: Failed login attempt for user 5002 from 10.0.5.74
+2026-12-19 13:10:47 INFO     app.http: GET /api/products 200 in 51 ms
+2026-12-19 13:13:42 INFO     app.auth: User 5272 logged in
+2026-12-19 13:16:25 DEBUG    app.cache: Cache hit for key product:344
+2026-12-19 13:19:29 INFO     app.http: GET /api/products 200 in 100 ms
+2026-12-19 13:19:39 WARNING  app.http: Slow request GET /api/search took 2340 ms
+2026-12-19 13:21:49 INFO     app.http: GET /api/products 200 in 18 ms
+2026-12-19 13:23:37 WARNING  app.auth: Failed login attempt for user 9938 from 10.0.0.215
+2026-12-19 13:27:53 WARNING  app.auth: Failed login attempt for user 1832 from 10.0.1.164
+2026-12-19 13:31:16 WARNING  app.http: Slow request GET /api/search took 1935 ms
+2026-12-19 13:34:13 INFO     app.worker: Job email-digest finished in 2.1s
+2026-12-19 13:35:00 INFO     app.http: POST /api/orders 201 in 278 ms
+2026-12-19 13:37:36 INFO     app.http: GET /api/products 200 in 102 ms
+2026-12-19 13:38:13 INFO     app.http: GET /api/products 200 in 54 ms
+2026-12-19 13:43:40 DEBUG    app.cache: Cache hit for key product:308
+2026-12-19 13:43:55 INFO     app.http: GET /api/products 200 in 26 ms
+2026-12-19 13:47:35 INFO     app.http: GET /api/products 200 in 31 ms
+2026-12-19 13:51:41 ERROR    app.http: Upstream service returned 502
+2026-12-19 13:54:11 ERROR    app.payment: Payment declined for order 51312
+2026-12-19 13:56:36 INFO     app.http: GET /api/products 200 in 33 ms
+2026-12-19 13:56:44 INFO     app.http: GET /api/products 200 in 138 ms
+2026-12-19 13:59:22 INFO     app.auth: User 3170 logged in
+2026-12-19 13:59:42 INFO     app.auth: User 5905 logged in
+2026-12-19 14:02:06 ERROR    app.payment: Payment declined for order 54349
+2026-12-19 14:02:21 ERROR    app.db: Query timed out after 5080 ms
+Traceback (most recent call last):
+  File "app/db/pool.py", line 88, in execute
+    cursor.execute(sql, params)
+psycopg2.OperationalError: canceling statement due to statement timeout
+2026-12-19 14:03:23 ERROR    app.db: Query timed out after 5038 ms
+2026-12-19 14:04:16 ERROR    app.db: Query timed out after 5028 ms
+2026-12-19 14:05:12 ERROR    app.db: Query timed out after 4961 ms
+2026-12-19 14:05:29 WARNING  app.db: Connection pool at 90% capacity
+2026-12-19 14:06:09 ERROR    app.db: Query timed out after 5061 ms
+2026-12-19 14:07:04 ERROR    app.db: Query timed out after 5174 ms
+Traceback (most recent call last):
+  File "app/db/pool.py", line 88, in execute
+    cursor.execute(sql, params)
+psycopg2.OperationalError: canceling statement due to statement timeout
+2026-12-19 14:07:24 ERROR    app.http: Upstream service returned 502
+2026-12-19 14:07:25 WARNING  app.db: Connection pool at 94% capacity
+2026-12-19 14:08:02 INFO     app.auth: User 8041 logged in
+2026-12-19 14:08:04 ERROR    app.db: Query timed out after 4998 ms
+2026-12-19 14:09:03 ERROR    app.db: Query timed out after 5147 ms
+2026-12-19 14:09:04 CRITICAL app.db: Connection pool exhausted, rejecting new requests
+2026-12-19 14:09:34 WARNING  app.db: Connection pool at 98% capacity
+2026-12-19 14:10:03 ERROR    app.db: Query timed out after 5168 ms
+2026-12-19 14:10:37 CRITICAL app.payment: Payment gateway unreachable
+2026-12-19 14:11:12 ERROR    app.db: Query timed out after 5044 ms
+2026-12-19 14:11:37 INFO     app.http: GET /api/products 200 in 51 ms
+2026-12-19 14:11:54 ERROR    app.db: Query timed out after 4999 ms
+2026-12-19 14:14:01 WARNING  app.http: Slow request GET /api/search took 1366 ms
+2026-12-19 14:14:12 INFO     app.http: GET /api/products 200 in 78 ms
+2026-12-19 14:15:55 INFO     app.http: GET /api/products 200 in 137 ms
+2026-12-19 14:16:02 INFO     app.db: Connection pool recovered
+2026-12-19 14:17:10 WARNING  app.http: Slow request GET /api/search took 1408 ms
+2026-12-19 14:21:01 INFO     app.auth: User 9785 logged in
+2026-12-19 14:21:17 INFO     app.cache: Cache refreshed (608 keys)
+2026-12-19 14:22:19 WARNING  app.http: Slow request GET /api/search took 1842 ms
+2026-12-19 14:22:41 WARNING  app.http: Slow request GET /api/search took 1471 ms
+2026-12-19 14:24:55 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 2771
+2026-12-19 14:27:38 INFO     app.worker: Job email-digest finished in 6.5s
+2026-12-19 14:39:47 INFO     app.http: POST /api/orders 201 in 268 ms
+2026-12-19 14:42:06 INFO     app.http: GET /api/products 200 in 49 ms
+2026-12-19 14:51:11 INFO     app.http: GET /api/products 200 in 120 ms
+2026-12-19 14:51:42 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 7745
+2026-12-19 14:57:22 INFO     app.http: POST /api/orders 201 in 80 ms
+2026-12-19 14:59:21 WARNING  app.auth: Failed login attempt for user 1406 from 10.0.2.190
+2026-12-19 15:02:15 INFO     app.http: GET /api/products 200 in 21 ms
+2026-12-19 15:11:51 WARNING  app.auth: Failed login attempt for user 2746 from 10.0.6.58
+2026-12-19 15:12:23 INFO     app.cache: Cache refreshed (886 keys)
+2026-12-19 15:14:51 INFO     app.http: GET /api/products 200 in 57 ms
+2026-12-19 15:19:18 INFO     app.http: POST /api/orders 201 in 60 ms
+2026-12-19 15:24:43 INFO     app.http: GET /api/products 200 in 103 ms
+2026-12-19 15:26:56 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 8461
+2026-12-19 15:28:28 INFO     app.cache: Cache refreshed (676 keys)
+2026-12-19 15:29:03 ERROR    app.payment: Payment declined for order 58486
+2026-12-19 15:29:08 INFO     app.auth: User 2988 logged in
+2026-12-19 15:30:50 INFO     app.cache: Cache refreshed (723 keys)
+2026-12-19 15:31:25 INFO     app.worker: Job email-digest finished in 4.6s
+2026-12-19 15:32:42 WARNING  app.auth: Failed login attempt for user 3780 from 10.0.1.74
+2026-12-19 15:35:08 INFO     app.http: POST /api/orders 201 in 211 ms
+2026-12-19 15:37:38 INFO     app.http: GET /api/products 200 in 118 ms
+2026-12-19 15:39:20 INFO     app.http: POST /api/orders 201 in 229 ms
+2026-12-19 15:39:36 DEBUG    app.cache: Cache hit for key product:278
+2026-12-19 15:39:54 ERROR    app.http: Upstream service returned 502
+2026-12-19 15:42:26 INFO     app.http: POST /api/orders 201 in 218 ms
+2026-12-19 15:44:00 INFO     app.http: GET /api/products 200 in 101 ms
+2026-12-19 15:45:27 WARNING  app.auth: Failed login attempt for user 4114 from 10.0.4.13
+2026-12-19 15:46:57 INFO     app.cache: Cache refreshed (327 keys)
+2026-12-19 15:51:34 INFO     app.http: GET /api/products 200 in 136 ms
+2026-12-19 15:52:48 INFO     app.worker: Job email-digest finished in 6.1s
+2026-12-19 16:04:45 INFO     app.worker: Job email-digest finished in 5.7s
+2026-12-19 16:13:04 DEBUG    app.cache: Cache hit for key product:823
+2026-12-19 16:14:24 WARNING  app.auth: Failed login attempt for user 2320 from 10.0.2.40
+2026-12-19 16:17:27 INFO     app.http: GET /api/products 200 in 46 ms
+2026-12-19 16:19:48 WARNING  app.cache: Cache miss rate above 40%
+2026-12-19 16:21:20 INFO     app.http: POST /api/orders 201 in 199 ms
+2026-12-19 16:21:42 INFO     app.auth: User 7371 logged in
+2026-12-19 16:27:53 DEBUG    app.cache: Cache hit for key product:616
+2026-12-19 16:30:00 DEBUG    app.cache: Cache hit for key product:489
+2026-12-19 16:33:31 INFO     app.http: GET /api/products 200 in 117 ms
+2026-12-19 16:34:29 INFO     app.http: POST /api/orders 201 in 229 ms
+2026-12-19 16:34:47 INFO     app.http: POST /api/orders 201 in 274 ms
+2026-12-19 16:35:38 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 9702
+2026-12-19 16:38:57 DEBUG    app.cache: Cache hit for key product:919
+2026-12-19 16:39:34 WARNING  app.http: Slow request GET /api/search took 1161 ms
+2026-12-19 16:39:52 INFO     app.http: POST /api/orders 201 in 286 ms
+2026-12-19 16:46:10 INFO     app.cache: Cache refreshed (614 keys)
+2026-12-19 16:53:26 INFO     app.http: POST /api/orders 201 in 165 ms
+2026-12-19 16:53:40 INFO     app.auth: User 5050 logged in
+2026-12-19 16:54:56 INFO     app.http: POST /api/orders 201 in 70 ms
+2026-12-19 16:55:30 WARNING  app.auth: Failed login attempt for user 8305 from 10.0.2.192
+2026-12-19 17:01:47 WARNING  app.http: Slow request GET /api/search took 1863 ms
+2026-12-19 17:10:19 INFO     app.http: GET /api/products 200 in 122 ms
+2026-12-19 17:11:03 INFO     app.http: GET /api/products 200 in 77 ms
+2026-12-19 17:12:53 DEBUG    app.cache: Cache hit for key product:353
+2026-12-19 17:13:29 INFO     app.http: GET /api/products 200 in 59 ms
+2026-12-19 17:14:41 INFO     app.auth: User 6733 logged in
+2026-12-19 17:15:08 INFO     app.http: GET /api/products 200 in 37 ms
+2026-12-19 17:17:48 INFO     app.http: POST /api/orders 201 in 254 ms
+2026-12-19 17:26:16 WARNING  app.cache: Cache miss rate above 40%
+2026-12-19 17:36:13 INFO     app.auth: User 2874 logged in
+2026-12-19 17:37:36 INFO     app.http: GET /api/products 200 in 68 ms
+2026-12-19 17:41:02 INFO     app.http: GET /api/products 200 in 140 ms
+2026-12-19 17:41:27 INFO     app.cache: Cache refreshed (285 keys)
+2026-12-19 17:47:45 INFO     app.http: GET /api/products 200 in 95 ms
+2026-12-19 17:49:23 INFO     app.auth: User 5198 logged in
+2026-12-19 17:59:19 INFO     app.http: GET /api/products 200 in 21 ms
+2026-12-19 18:04:32 INFO     app.http: POST /api/orders 201 in 249 ms
+2026-12-19 18:22:34 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 1672
+2026-12-19 18:27:23 WARNING  app.http: Slow request GET /api/search took 1116 ms
+2026-12-19 18:39:51 INFO     app.http: POST /api/orders 201 in 198 ms
+2026-12-19 18:45:09 INFO     app.cache: Cache refreshed (670 keys)
+2026-12-19 18:45:12 INFO     app.worker: Job email-digest finished in 7.6s
+2026-12-19 18:49:19 INFO     app.http: GET /api/products 200 in 107 ms
+2026-12-19 18:51:07 WARNING  app.http: Slow request GET /api/search took 2129 ms
+2026-12-19 18:52:46 WARNING  app.auth: Failed login attempt for user 8921 from 10.0.7.113
+2026-12-19 18:53:40 INFO     app.http: GET /api/products 200 in 106 ms
+2026-12-19 18:54:26 INFO     app.cache: Cache refreshed (212 keys)
+2026-12-19 19:00:33 INFO     app.worker: Job email-digest finished in 5.8s
+2026-12-19 19:05:15 WARNING  app.cache: Cache miss rate above 40%
+2026-12-19 19:13:22 INFO     app.http: POST /api/orders 201 in 309 ms
+2026-12-19 19:17:56 DEBUG    app.db: Executing query SELECT * FROM orders WHERE user_id = 6576
+2026-12-19 19:28:15 INFO     app.http: GET /api/products 200 in 130 ms
+2026-12-19 19:31:54 INFO     app.http: POST /api/orders 201 in 74 ms
+2026-12-19 19:39:42 DEBUG    app.cache: Cache hit for key product:683
+2026-12-19 19:53:59 INFO     app.worker: Job email-digest finished in 6.3s
+2026-12-19 20:05:18 INFO     app.auth: User 1282 logged in
+2026-12-19 20:15:19 INFO     app.http: GET /api/products 200 in 106 ms
+2026-12-19 20:30:35 INFO     app.cache: Cache refreshed (577 keys)
+2026-12-19 20:35:48 DEBUG    app.cache: Cache hit for key product:600
+2026-12-19 20:41:45 INFO     app.http: GET /api/products 200 in 78 ms
+2026-12-19 20:47:35 INFO     app.auth: User 7971 logged in

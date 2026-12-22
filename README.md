@@ -28,6 +28,14 @@ git clone https://github.com/Glitch953/Log-Analyzer.git
 cd Log-Analyzer
 ```
 
+- How To Run It On Kali:
+
+```
+tar -xzf log-analyzer-linux-kali.tar.gz
+chmod +x log-analyzer
+./log-analyzer stats sample.log
+```
+
 - Summary of a log file:
 
 ```
